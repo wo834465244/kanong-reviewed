@@ -1,5 +1,22 @@
 [
  {
+  "tid": 13259904,
+  "title": "黑嘿嘿5",
+  "board": "羊毛专区",
+  "fid": 282,
+  "post_time": "2026-12-25 07:43",
+  "time": "2026-12-25 07:43",
+  "replies": 0,
+  "author": "测试推送",
+  "content_text": "测试内容5 API秒级验证",
+  "content": "测试内容：验证GitHub API轮询秒级拿到新版，绕开raw CDN缓存。",
+  "images": [],
+  "posts": [],
+  "amount": "测试",
+  "conditions": "无",
+  "risk": "测试条目，非真实羊毛"
+ },
+ {
   "tid": 13259903,
   "title": "黑嘿嘿4",
   "board": "羊毛专区",
