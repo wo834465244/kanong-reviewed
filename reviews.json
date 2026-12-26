@@ -1,5 +1,41 @@
 [
   {
+    "tid": 13265512,
+    "title": "5-4",
+    "board": "羊毛交流",
+    "fid": 169,
+    "post_time": "2026-12-26 18:13",
+    "time": "2026-12-26 18:13",
+    "replies": 2,
+    "author": "to",
+    "content_text": "【原帖】5-4",
+    "content": "【原帖】5-4",
+    "images": [],
+    "posts": [
+      {
+        "author": "to",
+        "posted_at": "2026-12-26 18:13",
+        "content_text": "5-4",
+        "is_first": 1
+      },
+      {
+        "author": "to",
+        "posted_at": "2026-12-26 18:13",
+        "content_text": "#小程序://京东外卖/y7Js0zapafub4pI",
+        "is_first": 0
+      },
+      {
+        "author": "to",
+        "posted_at": "2026-12-26 18:13",
+        "content_text": "to 发表于 2026-12-26 18:13\n#小程序://京东外卖/y7Js0zapafub4pI\n1",
+        "is_first": 0
+      }
+    ],
+    "amount": "京东外卖满5减4券",
+    "conditions": "入口为回复楼层京东外卖小程序链接；适用品类、地区、新老用户资格与有效期帖内未写，以小程序页面为准",
+    "risk": ""
+  },
+  {
     "tid": 13265506,
     "title": "5-4",
     "board": "羊毛交流",
