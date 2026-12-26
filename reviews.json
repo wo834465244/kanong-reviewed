@@ -1,5 +1,32 @@
 [
   {
+    "tid": 13266457,
+    "title": "周一看看有没有得吃",
+    "board": "羊毛交流",
+    "fid": 169,
+    "post_time": "2026-12-27 03:15",
+    "time": "2026-12-27 03:15",
+    "replies": 0,
+    "author": "A-Mr.Hu",
+    "content_text": "【原帖】周一看看有没有得吃",
+    "content": "【原帖】周一看看有没有得吃",
+    "images": [
+      "https://my.kanongquan.com/public/emotion/face_chigua.png",
+      "https://app-att.kanongyun.com/pic/20261227/1798312503530372_93.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20"
+    ],
+    "posts": [
+      {
+        "author": "A-Mr.Hu",
+        "posted_at": "2026-12-27 03:15",
+        "content_text": "周一看看有没有得吃",
+        "is_first": 1
+      }
+    ],
+    "amount": "模拟收益分红卡1%分红比例，消费红包上限100元（配图：蚂蚁财富新用户专享）",
+    "conditions": "蚂蚁财富0门槛创建AI模拟策略，领取模拟收益分红卡（新用户专享）；策略模拟收益为正即可解锁消费红包（上限100元，配图）；原帖未写活动时间与入口路径，以蚂蚁财富活动页为准",
+    "risk": ""
+  },
+  {
     "tid": 13266452,
     "title": "平安银行支付会员里有橙长值破0",
     "board": "羊毛交流",
@@ -19483,52 +19510,6 @@
       }
     ],
     "amount": "",
-    "conditions": "见帖子内容/活动页",
-    "risk": ""
-  },
-  {
-    "tid": 13257228,
-    "title": "工行浙江地区任务中心登录礼，88立减金 ...",
-    "board": "羊毛专区",
-    "fid": 282,
-    "post_time": "2026-12-24 10:09",
-    "time": "2026-12-24 10:09",
-    "replies": 5,
-    "author": "心乱止于酥",
-    "content_text": "【原帖】\n工行浙江地区任务中心登录礼，88立减金",
-    "content": "【原帖】\n工行浙江地区任务中心登录礼，88立减金",
-    "images": [
-      "https://wx-app-att.kanongyun.com/pic/20261224/179807807338043_902.jpg?watermark/2/text/5Y2h5Yac56S-5Yy6/fontsize/360/fill/d2hpdGU=/dissolve/80/gravity/SouthEast/dx/20/dy/20/resize/0.5",
-      "https://wx-app-att.kanongyun.com/pic/20261224/1798078073384555_459.jpg?watermark/2/text/5Y2h5Yac56S-5Yy6/fontsize/360/fill/d2hpdGU=/dissolve/80/gravity/SouthEast/dx/20/dy/20/resize/0.5"
-    ],
-    "posts": [
-      {
-        "author": "书包有灰尘",
-        "time": "2026-12-24 10:14",
-        "content": "限卡吗？"
-      },
-      {
-        "author": "杨兄",
-        "time": "2026-12-24 10:14",
-        "content": "没有"
-      },
-      {
-        "author": "灰飞烟灭l",
-        "time": "2026-12-24 10:31",
-        "content": "没有"
-      },
-      {
-        "author": "xgfv",
-        "time": "2026-12-24 10:34",
-        "content": "没有"
-      },
-      {
-        "author": "千年撸一回",
-        "time": "2026-12-24 12:44",
-        "content": "特邀说的啥话线"
-      }
-    ],
-    "amount": "88立减",
     "conditions": "见帖子内容/活动页",
     "risk": ""
   }
