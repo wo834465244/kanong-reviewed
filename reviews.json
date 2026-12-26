@@ -1,5 +1,91 @@
 [
   {
+    "tid": 13264818,
+    "title": "外卖5-4",
+    "board": "羊毛交流",
+    "fid": 169,
+    "post_time": "2026-12-26 13:10",
+    "time": "2026-12-26 13:10",
+    "replies": 1,
+    "author": "你个锤锤",
+    "content_text": "【原帖】外卖5-4",
+    "content": "【原帖】外卖5-4",
+    "images": [],
+    "posts": [
+      {
+        "author": "你个锤锤",
+        "posted_at": "2026-12-26 13:10",
+        "content_text": "外卖5-4",
+        "is_first": 1
+      },
+      {
+        "author": "你个锤锤",
+        "posted_at": "2026-12-26 13:10",
+        "content_text": "#小程序://京东外卖/lWoWsIQGdKX7xlp",
+        "is_first": 0
+      },
+      {
+        "author": "你个锤锤",
+        "posted_at": "2026-12-26 13:10",
+        "content_text": "你个锤锤 发表于 2026-12-26 13:10\n#小程序://京东外卖/lWoWsIQGdKX7xlp\n6",
+        "is_first": 0
+      }
+    ],
+    "amount": "京东外卖满5减4券",
+    "conditions": "京东外卖，入口为回复楼层京东外卖小程序链接；适用品类、地区、新老用户资格与有效期帖内未写，以小程序页面为准",
+    "risk": ""
+  },
+  {
+    "tid": 13264788,
+    "title": "皖工还有",
+    "board": "羊毛交流",
+    "fid": 169,
+    "post_time": "2026-12-26 12:58",
+    "time": "2026-12-26 12:58",
+    "replies": 4,
+    "author": "华子拍华子",
+    "content_text": "【原帖】皖工还有",
+    "content": "【原帖】皖工还有",
+    "images": [
+      "https://app-att.kanongyun.com/pic/20261226/1798261106496242_540.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20"
+    ],
+    "posts": [
+      {
+        "author": "华子拍华子",
+        "posted_at": "2026-12-26 12:58",
+        "content_text": "皖工还有",
+        "is_first": 1
+      },
+      {
+        "author": "强弩之末",
+        "posted_at": "2026-12-26 13:03",
+        "content_text": "马上八大群主一转发我看你还能抢到不",
+        "is_first": 0
+      },
+      {
+        "author": "江东-华少",
+        "posted_at": "2026-12-26 13:10",
+        "content_text": "强弩之末 发表于 2026-12-26 13:03\n马上八大群主一转发我看你还能抢到不\n这个又不是抢的，这个靠运气不是100%中",
+        "is_first": 0
+      },
+      {
+        "author": "江东-华少",
+        "posted_at": "2026-12-26 13:10",
+        "content_text": "强弩之末 发表于 2026-12-26 13:03\n马上八大群主一转发我看你还能抢到不\n除非说没货的",
+        "is_first": 0
+      },
+      {
+        "author": "等一只狗",
+        "posted_at": "2026-12-26 13:10",
+        "content_text": "值多少？",
+        "is_first": 0
+      }
+    ],
+    "amount": "蛋糕卡/新业态实物大礼包等转盘奖品（原帖未写金额）",
+    "conditions": "皖工（安徽工会）幸运大转盘还有，配图为幸运抽奖转盘页：奖品含蛋糕卡、新业态实物大礼包等，剩余抽奖次数不限，活动时间2026-12-22 18:00至2027-01-31 00:00；入口路径原帖未写，以皖工活动页为准",
+    "risk": ""
+  },
+  {
     "tid": 13264724,
     "title": "有武汉农行xyk的直接领 50+50立减 自测 5gd.cn/5kE9b6",
     "board": "羊毛交流",
