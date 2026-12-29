@@ -1,5 +1,41 @@
 [
   {
+    "tid": 13273592,
+    "title": "京东叠加",
+    "board": "羊毛交流",
+    "fid": 169,
+    "post_time": "2026-12-29 17:09",
+    "time": "2026-12-29 17:09",
+    "replies": 2,
+    "author": "ggg444",
+    "content_text": "【原帖】京东叠加",
+    "content": "【原帖】京东叠加",
+    "images": [],
+    "posts": [
+      {
+        "author": "ggg444",
+        "posted_at": "2026-12-29 17:09",
+        "content_text": "京东叠加",
+        "is_first": 1
+      },
+      {
+        "author": "ggg444",
+        "posted_at": "2026-12-29 17:10",
+        "content_text": "#小程序://京东外卖/6GZ3mCak1w1MT0G",
+        "is_first": 0
+      },
+      {
+        "author": "ggg444",
+        "posted_at": "2026-12-29 17:10",
+        "content_text": "ggg444 发表于 2026-12-29 17:10\n#小程序://京东外卖/6GZ3mCak1w1MT0G\n1",
+        "is_first": 0
+      }
+    ],
+    "amount": "京东外卖叠加领券（帖内未写券面金额，以小程序页显示为准）",
+    "conditions": "经原帖回复的京东外卖小程序入口进入（posts内含小程序入口）；原帖未写金额/门槛/期限/其他条件，以小程序页显示为准",
+    "risk": ""
+  },
+  {
     "tid": "13273584",
     "title": "京东叠加",
     "board": "羊毛交流",
@@ -16000,72 +16036,6 @@
     ],
     "amount": "图片已查：支付宝「灵魂美食搭子」平分19.8元红包，你得9.9元碰一下支付红包、好友得9.9元",
     "conditions": "需用支付宝扫帖内二维码与发帖人组美食搭子平分红包；碰一下支付红包的消费门槛、可用商家与有效期帖内未写，以支付宝活动页为准",
-    "risk": ""
-  },
-  {
-    "tid": 13262087,
-    "title": "快去认证家人们",
-    "board": "羊毛交流",
-    "fid": 169,
-    "post_time": "2026-12-25 18:01",
-    "time": "2026-12-25 18:01",
-    "replies": 9,
-    "author": "苍山洱海的尽头",
-    "content_text": "【原帖】\n快去认证家人们",
-    "content": "【原帖】\n快去认证家人们",
-    "images": [
-      "https://my.kanongquan.com/public/emotion/face_jizhi.png",
-      "https://app-att.kanongyun.com/pic/20261225/1798192888684230_128.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20"
-    ],
-    "posts": [
-      {
-        "author": "你好有",
-        "time": "2026-12-25 18:03",
-        "content": "那个软件"
-      },
-      {
-        "author": "笨蛋不是那个洞",
-        "time": "2026-12-25 18:03",
-        "content": "下午刚当完董事长，晚上又是一级运动员，卡农老哥真是什么身份都有"
-      },
-      {
-        "author": "@何处不开宴@",
-        "time": "2026-12-25 18:03",
-        "content": "怎么搞"
-      },
-      {
-        "author": "Lpfffffff",
-        "time": "2026-12-25 18:05",
-        "content": "拼多多？"
-      },
-      {
-        "author": "@何处不开宴@",
-        "time": "2026-12-25 18:06",
-        "content": ""
-      },
-      {
-        "author": "hdm",
-        "time": "2026-12-25 18:06",
-        "content": "666"
-      },
-      {
-        "author": "苍山洱海的尽头",
-        "time": "2026-12-25 18:10",
-        "content": "Lpfffffff 发表于 2026-12-25 18:05\n拼多多？\n是的，拼夕夕"
-      },
-      {
-        "author": "hdm",
-        "time": "2026-12-25 18:11",
-        "content": "没入口"
-      },
-      {
-        "author": "小白白……",
-        "time": "2026-12-25 18:22",
-        "content": "笨蛋不是那个洞 发表于 2026-12-25 18:03\n下午刚当完董事长，晚上又是一级运动员，卡农老哥真是什么身份都有\n运动员什么鬼？"
-      }
-    ],
-    "amount": "图片已查：职业资质认证通过得50-100元现金打款（图示最高100元）",
-    "conditions": "图示入口为个人中心-设置-账号与安全-职业资质认证；平台帖内未写明（回帖猜拼多多，未核实）；需有可认证的真实职业资质（如图示国家一级运动员），审核通过才得",
     "risk": ""
   }
 ]
