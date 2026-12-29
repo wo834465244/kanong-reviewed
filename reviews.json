@@ -1,5 +1,55 @@
 [
   {
+    "tid": 13273895,
+    "title": "快手绑卡是真的？",
+    "board": "羊毛交流",
+    "fid": 169,
+    "post_time": "2026-12-29 18:36",
+    "time": "2026-12-29 18:36",
+    "replies": 4,
+    "author": "三和大神挂壁面",
+    "content_text": "【原帖】快手绑卡是真的？",
+    "content": "【原帖】快手绑卡是真的？",
+    "images": [
+      "https://app-att.kanongyun.com/pic/20261229/1798540597782662_786.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20"
+    ],
+    "posts": [
+      {
+        "author": "三和大神挂壁面",
+        "posted_at": "2026-12-29 18:36",
+        "content_text": "快手绑卡是真的？",
+        "is_first": 1
+      },
+      {
+        "author": "czjjhhf",
+        "posted_at": "2026-12-29 18:37",
+        "content_text": "最高",
+        "is_first": 0
+      },
+      {
+        "author": "爆爆丶",
+        "posted_at": "2026-12-29 18:37",
+        "content_text": "最高看不到吗",
+        "is_first": 0
+      },
+      {
+        "author": "三和大神挂壁面",
+        "posted_at": "2026-12-29 18:38",
+        "content_text": "czjjhhf 发表于 2026-12-29 18:37\n最高\n饿晕了",
+        "is_first": 0
+      },
+      {
+        "author": "三和大神挂壁面",
+        "posted_at": "2026-12-29 18:38",
+        "content_text": "爆爆丶 发表于 2026-12-29 18:37\n最高看不到吗\n饿晕了，有点模糊",
+        "is_first": 0
+      }
+    ],
+    "amount": "快手银行卡新人现金红包最高16元（配图：官方赠送、无门槛可提现；页面另有8.88元支付有礼专属绑卡福利、银行卡返1.4元现金，实际以页面为准）",
+    "conditions": "快手「我的钱包」-银行卡新人绑卡福利，配图显示点击领取、最高16元无门槛使用/马上可提现；标题问绑卡是否真的，回复提醒是「最高」非必得金额，资格与到账以快手页面为准",
+    "risk": ""
+  },
+  {
     "tid": 13273870,
     "title": "老哥们这个怎么完成有利润",
     "board": "羊毛交流",
@@ -15811,31 +15861,6 @@
     ],
     "amount": "赏帮悬赏任务10.22元（图片已查：广东农业银行新用户任务，帖主称已加单、图示剩余49单）",
     "conditions": "赏帮任务编号8750497：新用户、满16岁、无需绑银行卡、全国可做，下载中国农业银行APP做任务；做单限时1小时，人均用时约10分钟",
-    "risk": ""
-  },
-  {
-    "tid": 13262374,
-    "title": "招商风险评估过期重测三毛 https://actship-activityui.pa ...",
-    "board": "羊毛交流",
-    "fid": 169,
-    "post_time": "2026-12-25 19:00",
-    "time": "2026-12-25 19:00",
-    "replies": 0,
-    "author": "懒癌晚期吧",
-    "content_text": "【原帖】\n招商风险评估过期重测三毛\nhttps://actship-activityui.paas.cmbchina.com/ActPage.html?activityId=AGP20261019162751YtEVJI79&clean=false&behavior_entryid=scl001001&behavior_pageid=EE0A28AF&behavior_slotid=&DeviceType=E&Version=14.4.8&SystemVersion=12",
-    "content": "【原帖】\n招商风险评估过期重测三毛\nhttps://actship-activityui.paas.cmbchina.com/ActPage.html?activityId=AGP20261019162751YtEVJI79&clean=false&behavior_entryid=scl001001&behavior_pageid=EE0A28AF&behavior_slotid=&DeviceType=E&Version=14.4.8&SystemVersion=12",
-    "images": [
-      "https://wx-app-att.kanongyun.com/pic/20261225/1798196408299581_459.jpg?watermark/2/text/5Y2h5Yac56S-5Yy6/fontsize/360/fill/d2hpdGU=/dissolve/80/gravity/SouthEast/dx/20/dy/20/resize/0.5"
-    ],
-    "posts": [
-      {
-        "author": "懒癌晚期吧",
-        "time": "2026-12-25 19:00",
-        "content": "招商风险评估过期重测三毛\nhttps://actship-activityui.paas.cmbchina.com/ActPage.html?activityId=AGP20261019162751YtEVJI79&clean=false&behavior_entryid=scl001001&behavior_pageid=EE0A28AF&behavior_slotid=&DeviceType=E&Version=14.4.8&SystemVersion=12"
-      }
-    ],
-    "amount": "3元现金红包（标题写“三毛”，图片已查为招商银行「升金风暴-风评有礼」3元现金红包，帖主图显示已成功领取）",
-    "conditions": "招商银行活动：完成首次风险评估或风险评估过期重评任意一项即达标，帖内附招商银行活动链接；需有招商银行账户/APP登录资格，地区/期限帖内未写，以活动页为准",
     "risk": ""
   }
 ]
