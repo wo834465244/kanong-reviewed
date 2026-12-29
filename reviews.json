@@ -1,5 +1,41 @@
 [
   {
+    "tid": 13273206,
+    "title": "强子5-4",
+    "board": "羊毛交流",
+    "fid": 169,
+    "post_time": "2026-12-29 15:00",
+    "time": "2026-12-29 15:00",
+    "replies": 2,
+    "author": "机会哈哈",
+    "content_text": "【原帖】强子5-4",
+    "content": "【原帖】强子5-4",
+    "images": [],
+    "posts": [
+      {
+        "author": "机会哈哈",
+        "posted_at": "2026-12-29 15:00",
+        "content_text": "强子5-4",
+        "is_first": 1
+      },
+      {
+        "author": "机会哈哈",
+        "posted_at": "2026-12-29 15:00",
+        "content_text": "#小程序://京东外卖/1GmFqnwntnRHvxs",
+        "is_first": 0
+      },
+      {
+        "author": "机会哈哈",
+        "posted_at": "2026-12-29 15:00",
+        "content_text": "机会哈哈 发表于 2026-12-29 15:00\n#小程序://京东外卖/1GmFqnwntnRHvxs",
+        "is_first": 0
+      }
+    ],
+    "amount": "京东外卖满5减4券（原帖称强子5-4）",
+    "conditions": "经原帖回复的京东外卖小程序入口领取（posts内含小程序入口）；原帖未写期限/其他条件，以小程序页显示为准",
+    "risk": ""
+  },
+  {
     "tid": 13273161,
     "title": "农行APP-热门活d 校园答题有礼 目前8亓 应该不限制地区 可 ...",
     "board": "羊毛交流",
@@ -16122,42 +16158,6 @@
     ],
     "amount": "豆包20-10团购券（帖称）；图片已查：肯德基葡式蛋挞20元6只团购、代下单标价17.00元，帖主称还能润七八块（转卖套现类，不提供操作步骤）",
     "conditions": "帖内未写豆包券的领取入口、资格与有效期，需在豆包内确认自己是否有此20-10团购券及适用门店/商品；涉及把券用于肯德基蛋挞团购再转卖代下单，不提供操作步骤",
-    "risk": ""
-  },
-  {
-    "tid": 13261838,
-    "title": "byu卡自己邀请自己，希望不要被黑，刷了100u",
-    "board": "羊毛交流",
-    "fid": 169,
-    "post_time": "2026-12-25 16:48",
-    "time": "2026-12-25 16:48",
-    "replies": 3,
-    "author": "螃蟹哥",
-    "content_text": "【原帖】byu卡自己邀请自己，希望不要被黑，刷了100u",
-    "content": "【原帖】byu卡自己邀请自己，希望不要被黑，刷了100u",
-    "images": [
-      "https://wx-app-att.kanongyun.com/pic/20261225/1798188469690211_235.jpg?watermark/2/text/5Y2h5Yac56S-5Yy6/fontsize/360/fill/d2hpdGU=/dissolve/80/gravity/SouthEast/dx/20/dy/20/resize/0.5",
-      "https://wx-app-att.kanongyun.com/pic/20261225/1798188469710910_933.jpg?watermark/2/text/5Y2h5Yac56S-5Yy6/fontsize/360/fill/d2hpdGU=/dissolve/80/gravity/SouthEast/dx/20/dy/20/resize/0.5"
-    ],
-    "posts": [
-      {
-        "author": "低调159",
-        "posted_at": "2026-12-25 16:49",
-        "content_text": "这是啥，交易所？"
-      },
-      {
-        "author": "随便起个名07",
-        "posted_at": "2026-12-25 16:49",
-        "content_text": "不同实名吗？"
-      },
-      {
-        "author": "低调159",
-        "posted_at": "2026-12-25 16:56",
-        "content_text": "螃蟹哥 发表于 2026-12-25 16:54\n没有，by交易所\n刚看到是bybit，没新号了，我以为byu什么新交易所"
-      }
-    ],
-    "amount": "帖称byu卡邀请刷了100U（图片已查邀请好友奖励20/10美元、邀请记录奖励待发放）",
-    "conditions": "byu卡邀请活动晒单；奖励规则与资格以活动页面为准",
     "risk": ""
   }
 ]
