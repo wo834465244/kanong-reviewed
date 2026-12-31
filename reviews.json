@@ -1,5 +1,31 @@
 [
   {
+    "tid": 13282728,
+    "title": "广西建行分期又来了",
+    "board": "羊毛交流",
+    "fid": 169,
+    "post_time": "2027-01-01 01:49",
+    "time": "2027-01-01 01:49",
+    "replies": 0,
+    "author": "hem",
+    "content_text": "【原帖】广西建行分期又来了",
+    "content": "【原帖】广西建行分期又来了",
+    "images": [
+      "https://app-att.kanongyun.com/pic/20270101/1798739342412793_296.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20"
+    ],
+    "posts": [
+      {
+        "author": "hem",
+        "posted_at": "2027-1-1 01:49",
+        "content_text": "广西建行分期又来了",
+        "is_first": 1
+      }
+    ],
+    "amount": "66元（广西建行分期满减礼优惠）",
+    "conditions": "原帖称广西建行分期又来了；配图已视觉核为付款页原价5000.00元、广西建行分期满减礼优惠66元、实付4934.00元，付款方式为建设银行信用卡分期12期、435.83元/期（含利息24.67元/期）、年化利率约10.90%；须用建行信用卡分期付款且优惠档位/适用商户以付款页与活动规则为准，分期利息成本请自行核算",
+    "risk": ""
+  },
+  {
     "tid": 13282716,
     "title": "亲测小红书受邀签到活动没有T路，登录小红书有就是有没有就没有，分别是7天 14天和30",
     "board": "羊毛交流",
@@ -16367,44 +16393,6 @@
     ],
     "amount": "京东外卖叠加领券（帖内未写券面金额，以小程序页显示为准）",
     "conditions": "经原帖回复的京东外卖小程序入口进入（posts内含小程序入口）；原帖未写金额/门槛/期限/其他条件，以小程序页显示为准",
-    "risk": ""
-  },
-  {
-    "tid": "13273573",
-    "title": "【中国农业银行】顾先生，最后200份！10元微信立减金限时领，戳go.abchina.com/k/lYm",
-    "board": "羊毛交流",
-    "fid": "169",
-    "post_time": "2026-12-29 17:02",
-    "time": "2026-12-29 17:02",
-    "replies": "1",
-    "author": "夜场如此美",
-    "content_text": "【原帖】【中国农业银行】顾先生，最后200份！10元微信立减金限时领，戳go.abchina.com/k/lYm，详询95599。拒收请回复R。江苏1类卡收到湖南客户的。立减金通用。",
-    "content": "【原帖】【中国农业银行】顾先生，最后200份！10元微信立减金限时领，戳go.abchina.com/k/lYm，详询95599。拒收请回复R。江苏1类卡收到湖南客户的。立减金通用。",
-    "images": [
-      "https://app-att.kanongyun.com/pic/20261229/1798534919488548_904.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20"
-    ],
-    "posts": [
-      {
-        "author": "夜场如此美",
-        "posted_at": "2026-12-29 17:02",
-        "content_text": "【中国农业银行】顾先生，最后200份！10元微信立减金限时领，戳go.abchina.com/k/lYm，详询95599。拒收请回复R。江苏1类卡收到湖南客户的。立减金通用。",
-        "is_first": 1
-      },
-      {
-        "author": "哈哈哈笑死我了",
-        "posted_at": "2026-12-29 17:03",
-        "content_text": "顾先生",
-        "is_first": 0
-      },
-      {
-        "author": "简单丨普通",
-        "posted_at": "2026-12-29 17:04",
-        "content_text": "我看不是先生，是cs",
-        "is_first": 0
-      }
-    ],
-    "amount": "10元微信立减金（农行干饭人立减金，配图显示已领）",
-    "conditions": "中国农业银行短信邀约链接go.abchina.com/k/lYm（原帖称最后200份、江苏1类卡收到湖南客户短信、立减金通用）；配图规则：即日起至2026年12月31日、仅限湖南农行指定客户、同一客户1次领取机会、份数有限先到先得、微信立减金仅限绑定农业银行湖南省分行借记卡使用微信支付时抵扣",
     "risk": ""
   }
 ]
