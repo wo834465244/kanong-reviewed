@@ -1,5 +1,50 @@
 [
   {
+    "tid": 13280998,
+    "title": "再跑一单睡觉",
+    "board": "羊毛交流",
+    "fid": 169,
+    "post_time": "2026-12-31 21:20",
+    "time": "2026-12-31 21:20",
+    "replies": 3,
+    "author": "自古美人都是妖",
+    "content_text": "【原帖】再跑一单睡觉",
+    "content": "【原帖】再跑一单睡觉",
+    "images": [
+      "https://my.kanongquan.com/public/emotion/face_kuse.png",
+      "https://app-att.kanongyun.com/pic/20261231/1798723203879988_679.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20"
+    ],
+    "posts": [
+      {
+        "author": "自古美人都是妖",
+        "posted_at": "2026-12-31 21:20",
+        "content_text": "再跑一单睡觉",
+        "is_first": 1
+      },
+      {
+        "author": "今天天气好晴朗c",
+        "posted_at": "2026-12-31 21:20",
+        "content_text": "加油",
+        "is_first": 0
+      },
+      {
+        "author": "王源凉皮凉面",
+        "posted_at": "2026-12-31 21:22",
+        "content_text": "高德有300",
+        "is_first": 0
+      },
+      {
+        "author": "自古美人都是妖",
+        "posted_at": "2026-12-31 21:22",
+        "content_text": "今天天气好晴朗c 发表于 2026-12-31 21:20\n加油\n好堵车啊！",
+        "is_first": 0
+      }
+    ],
+    "amount": "跨年完单奖励最高888元（图示档位：3单60元、4单再30元、6单再90元，另有5元完单奖；回复称高德有300元）",
+    "conditions": "司机端奖励中心跨年奖励：膨胀卡全员领、完单奖叠加；限时段12月31日-1月1日，有效期至2027-01-01 02:00，图示3单得60元、4单再得30元、6单再得90元，另5元完单奖有效期至2027-01-03 23:59；须全程打开APP保障奖励计算，具体平台/城市/订单类型以奖励中心页面为准（回复称高德有300元，原帖未写平台名）",
+    "risk": ""
+  },
+  {
     "tid": 13280955,
     "title": "现在还有",
     "board": "羊毛交流",
@@ -17981,42 +18026,6 @@
     ],
     "amount": "消费券：3000-400、3000-410、4000-520、4000-535、5500-715、5500-（原帖在此截断）",
     "conditions": "红果短剧App内直接搜「消费券」查看/领取；适用范围、资格与有效期原帖未写，以活动页为准",
-    "risk": ""
-  },
-  {
-    "tid": 13265762,
-    "title": "没毛真烦，京东领券吃个晚饭算了",
-    "board": "羊毛交流",
-    "fid": 169,
-    "post_time": "2026-12-26 20:03",
-    "time": "2026-12-26 20:03",
-    "replies": 3,
-    "author": "ggg444",
-    "content_text": "【原帖】没毛真烦，京东领券吃个晚饭算了",
-    "content": "【原帖】没毛真烦，京东领券吃个晚饭算了",
-    "images": [],
-    "posts": [
-      {
-        "author": "ggg444",
-        "posted_at": "2026-12-26 20:03",
-        "content_text": "没毛真烦，京东领券吃个晚饭算了",
-        "is_first": 1
-      },
-      {
-        "author": "ggg444",
-        "posted_at": "2026-12-26 20:05",
-        "content_text": "ggg444 发表于 2026-12-26 20:05\n#小程序://京东外卖/AUznh70pEyegKLm\n1",
-        "is_first": 0
-      },
-      {
-        "author": "ggg444",
-        "posted_at": "2026-12-26 20:05",
-        "content_text": "ggg444 发表于 2026-12-26 20:05\n#小程序://京东外卖/AUznh70pEyegKLm\n1",
-        "is_first": 0
-      }
-    ],
-    "amount": "京东外卖领券（帖内未写券面金额）",
-    "conditions": "入口为回复楼层京东外卖小程序链接；适用品类、地区、新老用户资格与有效期帖内未写，以小程序页面为准",
     "risk": ""
   }
 ]
