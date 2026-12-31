@@ -1,5 +1,37 @@
 [
   {
+    "tid": 13280135,
+    "title": "跨年固定老的羊毛，江苏农商行月月刷10毛",
+    "board": "羊毛交流",
+    "fid": 169,
+    "post_time": "2026-12-31 16:25",
+    "time": "2026-12-31 16:25",
+    "replies": 1,
+    "author": "我来送人头了",
+    "content_text": "【原帖】跨年固定老的羊毛，江苏农商行月月刷10毛",
+    "content": "【原帖】跨年固定老的羊毛，江苏农商行月月刷10毛",
+    "images": [
+      "https://app-att.kanongyun.com/pic/20261231/1798705487976673_368.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20"
+    ],
+    "posts": [
+      {
+        "author": "我来送人头了",
+        "posted_at": "2026-12-31 16:25",
+        "content_text": "跨年固定老的羊毛，江苏农商行月月刷10毛",
+        "is_first": 1
+      },
+      {
+        "author": "杪树枝条",
+        "posted_at": "2026-12-31 16:27",
+        "content_text": "舒服了，破0毛",
+        "is_first": 0
+      }
+    ],
+    "amount": "最高10元微信立减金（1+2+3+4元）",
+    "conditions": "江苏辖内农村商业银行（不含无锡、苏州、江南、张家港、昆山、太仓、常熟和江阴农商行）圆鼎借记卡/信用卡月月刷：配图扫码参与领1元立减金，30天内微信支付累积2笔再得2元、5笔再得3元、10笔再得4元；借记卡/信用卡各可参加一次，名额借记卡12000个、信用卡20000个，先到先得，入口见原帖配图二维码",
+    "risk": ""
+  },
+  {
     "tid": 13280119,
     "title": "【中国农业银行】掌银送金喜抽微信立减金，进掌银城市专区或戳 go.abchina.com/k/gpX",
     "board": "羊毛交流",
@@ -18076,38 +18108,6 @@
     ],
     "amount": "京东外卖5-4（原帖标题「强子5-4」）",
     "conditions": "经回复中的京东外卖小程序入口领取/使用，以页面为准",
-    "risk": ""
-  },
-  {
-    "tid": 13265101,
-    "title": "#小程序://旺仔/OYzBzCfypziLGNz 美滋滋喝",
-    "board": "羊毛交流",
-    "fid": 169,
-    "post_time": "2026-12-26 15:18",
-    "time": "2026-12-26 15:18",
-    "replies": 1,
-    "author": "帝青天3",
-    "content_text": "【原帖】#小程序://旺仔/OYzBzCfypziLGNz\n美滋滋喝",
-    "content": "【原帖】#小程序://旺仔/OYzBzCfypziLGNz\n美滋滋喝",
-    "images": [
-      "https://app-att.kanongyun.com/pic/20261226/1798269493033551_692.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20"
-    ],
-    "posts": [
-      {
-        "author": "帝青天3",
-        "posted_at": "2026-12-26 15:18",
-        "content_text": "#小程序://旺仔/OYzBzCfypziLGNz\n美滋滋喝",
-        "is_first": 1
-      },
-      {
-        "author": "非洲卷饼",
-        "posted_at": "2026-12-26 15:23",
-        "content_text": "兑了三个，提醒后去的，可以多号，但是核销是实时码",
-        "is_first": 0
-      }
-    ],
-    "amount": "旺仔饮品兑换（原帖未写金额/数量，回复称兑了三个）",
-    "conditions": "经原帖旺仔小程序入口参与；回复称核销为实时码，以小程序页面为准",
     "risk": ""
   }
 ]
