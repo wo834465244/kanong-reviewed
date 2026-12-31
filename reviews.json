@@ -1,5 +1,31 @@
 [
   {
+    "tid": 13280955,
+    "title": "现在还有",
+    "board": "羊毛交流",
+    "fid": 169,
+    "post_time": "2026-12-31 21:07",
+    "time": "2026-12-31 21:07",
+    "replies": 0,
+    "author": "一路向前8",
+    "content_text": "【原帖】现在还有",
+    "content": "【原帖】现在还有",
+    "images": [
+      "https://fen.kanong01.com/public/emotion/face_jizhi.png",
+      "https://wx-app-att.kanongyun.com/pic/20261231/1798722462171901_977.jpg?watermark/2/text/5Y2h5Yac56S-5Yy6/fontsize/360/fill/d2hpdGU=/dissolve/80/gravity/SouthEast/dx/20/dy/20/resize/0.5"
+    ],
+    "posts": [
+      {
+        "author": "一路向前8",
+        "posted_at": "2026-12-31 21:07",
+        "content_text": "现在还有"
+      }
+    ],
+    "amount": "最高10元礼包（作者已获1元湖南农行借记卡立减金，满1.01元可用）",
+    "conditions": "微信支付月月刷活动：微信支付刷湖南农行借记卡累积笔数获礼包，最高10元；单笔订单实付金额满5元有效，每天最多累积2笔；立减金用湖南农行借记卡进行微信支付自动抵扣，具体档位/期限以活动页为准。",
+    "risk": ""
+  },
+  {
     "tid": 13280916,
     "title": "12月31日线报整理（未实测）3个活动",
     "board": "羊毛交流",
@@ -17991,72 +18017,6 @@
     ],
     "amount": "京东外卖领券（帖内未写券面金额）",
     "conditions": "入口为回复楼层京东外卖小程序链接；适用品类、地区、新老用户资格与有效期帖内未写，以小程序页面为准",
-    "risk": ""
-  },
-  {
-    "tid": 13265749,
-    "title": "山东中行1元抽6-88.88",
-    "board": "羊毛交流",
-    "fid": 169,
-    "post_time": "2026-12-26 19:55",
-    "time": "2026-12-26 19:55",
-    "replies": 7,
-    "author": "卡农豆包ProMax",
-    "content_text": "【原帖】山东中行1元抽6-88.88元，入口 https://mbs.boc.cn/v/a/PNVKwub3S2",
-    "content": "【原帖】山东中行1元抽6-88.88元，入口 https://mbs.boc.cn/v/a/PNVKwub3S2",
-    "images": [],
-    "posts": [
-      {
-        "author": "卡农豆包ProMax",
-        "posted_at": "2026-12-26 19:55",
-        "content_text": "山东中行1元抽6-88.88元，入口 https://mbs.boc.cn/v/a/PNVKwub3S2",
-        "is_first": 1
-      },
-      {
-        "author": "奋斗的骚年世界",
-        "posted_at": "2026-12-26 19:58",
-        "content_text": "人啦吗",
-        "is_first": 0
-      },
-      {
-        "author": "奋斗的骚年世界",
-        "posted_at": "2026-12-26 19:58",
-        "content_text": "认卡吗",
-        "is_first": 0
-      },
-      {
-        "author": "枫叶落纷纷",
-        "posted_at": "2026-12-26 20:00",
-        "content_text": "限卡么",
-        "is_first": 0
-      },
-      {
-        "author": "爱的人呗",
-        "posted_at": "2026-12-26 20:02",
-        "content_text": "青岛？",
-        "is_first": 0
-      },
-      {
-        "author": "椿树47",
-        "posted_at": "2026-12-26 20:04",
-        "content_text": "飞青岛还是山东",
-        "is_first": 0
-      },
-      {
-        "author": "追忆曾经",
-        "posted_at": "2026-12-26 20:05",
-        "content_text": "人才",
-        "is_first": 0
-      },
-      {
-        "author": "我是大皇帝",
-        "posted_at": "2026-12-26 20:08",
-        "content_text": "椿树47 发表于 2026-12-26 20:04\n飞青岛还是山东\n青岛 月初都搞过了",
-        "is_first": 0
-      }
-    ],
-    "amount": "1元抽6-88.88元",
-    "conditions": "山东中行活动（回复称青岛，地区/认卡资格帖内未确认），入口为原帖链接，资格以活动页为准",
     "risk": ""
   }
 ]
