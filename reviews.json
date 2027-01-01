@@ -1,5 +1,32 @@
 [
   {
+    "tid": 13284355,
+    "title": "去抽，2号抽了6",
+    "board": "羊毛交流",
+    "fid": 169,
+    "post_time": "2027-1-1 12:43",
+    "time": "2027-1-1 12:43",
+    "replies": 0,
+    "author": "春风一笑醉红尘",
+    "content_text": "【原帖】去抽，2号抽了6",
+    "content": "【原帖】去抽，2号抽了6",
+    "images": [
+      "https://app-att.kanongyun.com/pic/20270101/1798778569155868_768.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20",
+      "https://app-att.kanongyun.com/pic/20270101/1798778569167638_63.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20"
+    ],
+    "posts": [
+      {
+        "author": "春风一笑醉红尘",
+        "posted_at": "2027-1-1 12:43",
+        "content_text": "去抽，2号抽了6",
+        "is_first": 1
+      }
+    ],
+    "amount": "银行卡天天抽奖，原帖称抽了6（配图工行储蓄卡立减金1.05元、1.05元、1元等券）",
+    "conditions": "支付宝银行卡天天抽奖：每日用卡支付抽银行立减金/支付红包等，浏览工商银行、光大银行、网商银行服务大厅可得更多抽奖机会（配图）；原帖标题称2号抽了6，未写多号操作步骤，资格/奖品以活动页为准",
+    "risk": ""
+  },
+  {
     "tid": 13284350,
     "title": "招行基金庄园抽至高18888体验金",
     "board": "羊毛交流",
@@ -15355,23 +15382,6 @@
     ],
     "amount": "华夏银行抽奖最高1000元京东E卡；阳光普照奖1元微信立减金，作者称抽了4个1元（图示另有6元微信立减金、50/100/1000元京东E卡奖项）",
     "conditions": "华夏银行「全勤活跃 年终狂欢」抽奖，入口链接见原帖 https://sc.hxb.com.cn:6443/t/H1 ；图示能量分1000、剩余0次抽奖机会，具体参与资格/抽奖次数/规则以活动页为准",
-    "risk": ""
-  },
-  {
-    "tid": "13280594",
-    "title": "支付有礼",
-    "board": "羊毛交流",
-    "fid": "169",
-    "post_time": "2026-12-31 19:10",
-    "time": "2026-12-31 19:10",
-    "replies": "1",
-    "author": "努力努力再努力2",
-    "content_text": "【原帖】支付有礼",
-    "content": "【原帖】支付有礼",
-    "images": "['https://wx-app-att.kanongyun.com/pic/20261231/1798715420043792_291.jpg?watermark/2/text/5Y2h5Yac56S-5Yy6/fontsize/360/fill/d2hpdGU=/dissolve/80/gravity/SouthEast/dx/20/dy/20/resize/0.5']",
-    "posts": "[{'author': '努力努力再努力2', 'posted_at': '2026-12-31 19:10', 'content_text': '支付有礼', 'is_first': 1}, {'author': '关注塔菲喵', 'posted_at': '2026-12-31 19:11', 'content_text': '', 'is_first': 0}]",
-    "amount": "支付有礼做任务得0.1-20元到店支付红包（图示多项：开通广发银行黄金账户10元、下单完成手机回收20元等）",
-    "conditions": "入口为配图「支付有礼-做任务赚好礼」页（正文未另写平台名）；图示任务：开通广发银行黄金账户得10元到店支付红包（下笔可用）、逛一逛燃气保险得0.1元、逛一逛水务综合服务得0.1元、开通手机话费自动充得0.3元、电信积分兑5元话费红包得1元、下单并完成1笔手机回收得20元，均为到店支付红包，具体任务与资格以页面显示为准",
     "risk": ""
   }
 ]
