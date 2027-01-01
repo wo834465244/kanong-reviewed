@@ -1,5 +1,90 @@
 [
   {
+    "tid": 13284122,
+    "title": "还行",
+    "board": "羊毛交流",
+    "fid": 169,
+    "post_time": "2027-01-01 11:27",
+    "time": "2027-01-01 11:27",
+    "replies": 0,
+    "author": "从今开",
+    "content_text": "【原帖】还行",
+    "content": "【原帖】还行",
+    "images": [
+      "https://app-att.kanongyun.com/pic/20270101/1798774033541520_109.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20",
+      "https://app-att.kanongyun.com/pic/20270101/1798774033543827_541.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20"
+    ],
+    "posts": [
+      {
+        "author": "从今开",
+        "posted_at": "2027-1-1 11:27",
+        "content_text": "还行",
+        "is_first": 1
+      }
+    ],
+    "amount": "微信摇优惠银行立减金：邮储银行储蓄卡4.5元（满70元可用）、交通银行储蓄卡4.6元（满4.61元可用），配图均显示领取成功",
+    "conditions": "微信支付摇一摇/摇优惠领取，立减金用微信支付自动抵扣；金额为配图个例、非固定，以摇优惠页面实际为准",
+    "risk": ""
+  },
+  {
+    "tid": 13284121,
+    "title": "缩水三分之一",
+    "board": "羊毛交流",
+    "fid": 169,
+    "post_time": "2027-01-01 11:26",
+    "time": "2027-01-01 11:26",
+    "replies": 0,
+    "author": "狂刀三浪",
+    "content_text": "【原帖】缩水三分之一",
+    "content": "【原帖】缩水三分之一",
+    "images": [
+      "https://app-att.kanongyun.com/pic/20270101/1798774012307457_845.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20"
+    ],
+    "posts": [
+      {
+        "author": "狂刀三浪",
+        "posted_at": "2027-1-1 11:26",
+        "content_text": "缩水三分之一",
+        "is_first": 1
+      }
+    ],
+    "amount": "2元微信立减金（满2.01元可用，配图抽中）",
+    "conditions": "工行任务中心「借记卡拼多多首绑有礼」：有机会抽取2元微信立减金，配图显示六重礼6/6、去抽奖；原帖称缩水三分之一",
+    "risk": ""
+  },
+  {
+    "tid": 13284120,
+    "title": "普惠来了小程序热门活动25毛 去年没玩过的可以继续，玩过的 ...",
+    "board": "羊毛交流",
+    "fid": 169,
+    "post_time": "2027-01-01 11:26",
+    "time": "2027-01-01 11:26",
+    "replies": 1,
+    "author": "控境i",
+    "content_text": "【原帖】普惠来了小程序热门活动25毛\n去年没玩过的可以继续，玩过的不行",
+    "content": "【原帖】普惠来了小程序热门活动25毛\n去年没玩过的可以继续，玩过的不行",
+    "images": [
+      "https://app-att.kanongyun.com/pic/20270101/1798773931575555_950.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20"
+    ],
+    "posts": [
+      {
+        "author": "控境i",
+        "posted_at": "2027-1-1 11:26",
+        "content_text": "普惠来了小程序热门活动25毛\n去年没玩过的可以继续，玩过的不行",
+        "is_first": 1
+      },
+      {
+        "author": "控境i",
+        "posted_at": "2027-1-1 11:26",
+        "content_text": "这活动也缩水了，去年35",
+        "is_first": 0
+      }
+    ],
+    "amount": "原帖称25毛（普惠来了小程序热门活动；回复称去年35、今年缩水）",
+    "conditions": "普惠来了小程序「热门活动」：原帖称去年没玩过的可以继续、玩过的不行；配图热门活动列表含首添企业微信立得5元好礼、对公开户新客好礼二选一、认证企业最高享20元好礼、邀请有礼、贷款测额最高领100元好礼等，各项截止多为2027-03-31（邀请有礼至2027-01-31），具体以小程序活动细则为准",
+    "risk": ""
+  },
+  {
     "tid": 13284112,
     "title": "V还款 江苏银行减了5块多还不错",
     "board": "羊毛交流",
@@ -15211,88 +15296,6 @@
     ],
     "amount": "最高10元微信立减金（1+2+3+4元）",
     "conditions": "江苏辖内农村商业银行（不含无锡、苏州、江南、张家港、昆山、太仓、常熟和江阴农商行）圆鼎借记卡/信用卡月月刷：配图扫码参与领1元立减金，30天内微信支付累积2笔再得2元、5笔再得3元、10笔再得4元；借记卡/信用卡各可参加一次，名额借记卡12000个、信用卡20000个，先到先得，入口见原帖配图二维码",
-    "risk": ""
-  },
-  {
-    "tid": 13280119,
-    "title": "【中国农业银行】掌银送金喜抽微信立减金，进掌银城市专区或戳 go.abchina.com/k/gpX",
-    "board": "羊毛交流",
-    "fid": 169,
-    "post_time": "2026-12-31 16:18",
-    "time": "2026-12-31 16:18",
-    "replies": 1,
-    "author": "全村唯一操盘手",
-    "content_text": "【原帖】【中国农业银行】掌银送金喜抽微信立减金，进掌银城市专区或戳 go.abchina.com/k/gpX 领完即止，详询95599。拒收请回复R",
-    "content": "【原帖】【中国农业银行】掌银送金喜抽微信立减金，进掌银城市专区或戳 go.abchina.com/k/gpX 领完即止，详询95599。拒收请回复R",
-    "images": [],
-    "posts": [
-      {
-        "author": "全村唯一操盘手",
-        "posted_at": "2026-12-31 16:18",
-        "content_text": "【中国农业银行】掌银送金喜抽微信立减金，进掌银城市专区或戳 go.abchina.com/k/gpX 领完即止，详询95599。拒收请回复R",
-        "is_first": 1
-      },
-      {
-        "author": "全村唯一操盘手",
-        "posted_at": "2026-12-31 16:18",
-        "content_text": "拉出来的毛 没领的到月底领",
-        "is_first": 0
-      }
-    ],
-    "amount": "微信立减金（金额未注明）",
-    "conditions": "中国农业银行掌银送金喜抽微信立减金：进掌银城市专区或原帖短链领取，领完即止，详询95599；作者回复称没领的到月底领，具体资格/金额以本人掌银活动页为准",
-    "risk": ""
-  },
-  {
-    "tid": 13280107,
-    "title": "湖南交行保险更新了，这次28上次28也不错了，金宝箱可能是上次bug后没有补过的",
-    "board": "羊毛交流",
-    "fid": 169,
-    "post_time": "2026-12-31 16:12",
-    "time": "2026-12-31 16:12",
-    "replies": 0,
-    "author": "爱你胜过自己",
-    "content_text": "【原帖】湖南交行保险更新了，这次28上次28也不错了，金宝箱可能是上次bug后没有补过的",
-    "content": "【原帖】湖南交行保险更新了，这次28上次28也不错了，金宝箱可能是上次bug后没有补过的",
-    "images": [
-      "https://daikuan-app-att.kanongyun.com/pic/20261231/1798704728823299896.jpg?watermark/1/image/a29kbzovL2tuLWRhaWt1YW4tYXBwL3BpYy8yMDI2MDQxNy9xaV9uaXVfMTc3NjQxNTY5MDE2NV8zMV8zNzdfMTg5LnBuZw==/dissolve/100/gravity/SouthEast/dx/10/dy/10/ws/0.2"
-    ],
-    "posts": [
-      {
-        "author": "爱你胜过自己",
-        "posted_at": "2026-12-31 16:12",
-        "content_text": "湖南交行保险更新了，这次28上次28也不错了，金宝箱可能是上次bug后没有补过的",
-        "is_first": 1
-      }
-    ],
-    "amount": "28元支付红包（配图已核：湘交福利季开宝箱获得28元支付红包）",
-    "conditions": "湖南交行（湘交福利季）保险任务已更新：原帖称这次28、上次28，金宝箱可能是上次bug后没有补过的；已有保险任务/开宝箱次数者进湘交福利季开宝箱领取，具体入口与资格以本人活动页为准",
-    "risk": ""
-  },
-  {
-    "tid": 13280081,
-    "title": "兴业估计还有 我这黑户也能匀到一点儿 财富陪伴季 热门活动先进18理财节 入口死难找",
-    "board": "羊毛交流",
-    "fid": 169,
-    "post_time": "2026-12-31 16:04",
-    "time": "2026-12-31 16:04",
-    "replies": 0,
-    "author": "hong眼",
-    "content_text": "【原帖】兴业估计还有 我这黑户也能匀到一点儿 财富陪伴季 热门活动先进18理财节 入口死难找",
-    "content": "【原帖】兴业估计还有 我这黑户也能匀到一点儿 财富陪伴季 热门活动先进18理财节 入口死难找",
-    "images": [
-      "https://app-att.kanongyun.com/pic/20261231/1798704137242623_443.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20"
-    ],
-    "posts": [
-      {
-        "author": "hong眼",
-        "posted_at": "2026-12-31 16:04",
-        "content_text": "兴业估计还有 我这黑户也能匀到一点儿 财富陪伴季 热门活动先进18理财节 入口死难找",
-        "is_first": 1
-      }
-    ],
-    "amount": "5000微克黄金红包（配图已核：抽中5000微克，财富陪伴季活动）",
-    "conditions": "兴业银行2026财富陪伴季：原帖称热门活动先进18理财节找入口（入口难找）；完成浏览等任务获得抽奖机会，配图示浏览类任务抽奖次数+1、购买/定投积存金等任务次数更多，具体资格与规则以本人活动页为准",
     "risk": ""
   }
 ]
