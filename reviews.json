@@ -1,5 +1,32 @@
 [
   {
+    "tid": 13288999,
+    "title": "Zfb转账 青海西宁工行1000-5两次，此外还有1000-2三次 ...",
+    "board": "羊毛交流",
+    "fid": 169,
+    "post_time": "2027-1-2 20:19",
+    "time": "2027-1-2 20:19",
+    "replies": 0,
+    "author": "李二拐",
+    "content_text": "【原帖】Zfb转账 青海西宁工行1000-5两次，此外还有1000-2三次",
+    "content": "【原帖】Zfb转账 青海西宁工行1000-5两次，此外还有1000-2三次",
+    "images": [
+      "https://wx-app-att.kanongyun.com/pic/20260102/1798892296807271649.jpg?watermark/2/text/5Y2h5Yac56S-5Yy6/fontsize/360/fill/d2hpdGU=/dissolve/80/gravity/SouthEast/dx/20/dy/20/resize/0.5",
+      "https://wx-app-att.kanongyun.com/pic/20260102/1798892338950725649.jpg?watermark/2/text/5Y2h5Yac56S-5Yy6/fontsize/360/fill/d2hpdGU=/dissolve/80/gravity/SouthEast/dx/20/dy/20/resize/0.5"
+    ],
+    "posts": [
+      {
+        "author": "李二拐",
+        "posted_at": "2027-1-2 20:19",
+        "content_text": "Zfb转账 青海西宁工行1000-5两次，此外还有1000-2三次",
+        "is_first": 1
+      }
+    ],
+    "amount": "支付宝转账满1000减5元（帖称两次）、满1000减2元（帖称三次）",
+    "conditions": "青海西宁工行（工商银行储蓄卡）；支付宝转账支付满1000元；配图交易记录示订单1000元、工商银行立减金-5元，配图活动页另示工商银行储蓄卡支付宝立减金支付满1000元最高立减4元、每自然月3次、活动时间2027.01.01-2027.02.28、全场景可用（金额次数以活动页及实际立减为准）",
+    "risk": ""
+  },
+  {
     "tid": 13288971,
     "title": "广州工行企微，没有入口可以链接抽，但只有预留手机号才能抽，要不然受邀，不能多号 h",
     "board": "羊毛交流",
@@ -17793,32 +17820,6 @@
     ],
     "amount": "至高627元福利（兴业银行新春马拉松组队）",
     "conditions": "兴业银行「新春马拉松」邀请好友组队赢里程：扫码或凭配图邀请码加入TA的小队，做任务攒里程赢至高627元福利；配图示完成3人组队、全员奔跑里程达标5km、全员资产提升10万元保持7天等任务，以活动规则为准",
-    "risk": ""
-  },
-  {
-    "tid": 13281920,
-    "title": "美滋滋",
-    "board": "羊毛交流",
-    "fid": 169,
-    "post_time": "2027-01-01 00:33",
-    "time": "2027-01-01 00:33",
-    "replies": 0,
-    "author": "帝青天3",
-    "content_text": "【原帖】美滋滋",
-    "content": "【原帖】美滋滋",
-    "images": [
-      "https://app-att.kanongyun.com/pic/20270101/1798734774263918_940.jpg?x-oss-process=image/watermark,image_cGljLzIwMTgwMjAzL29zc18xNTE3NjI1NjIzMDE5XzIzM182OTJfNzUzLnBuZw==,t_50,g_se,x_20,y_20"
-    ],
-    "posts": [
-      {
-        "author": "帝青天3",
-        "posted_at": "2027-1-1 00:33",
-        "content_text": "美滋滋",
-        "is_first": 1
-      }
-    ],
-    "amount": "至高100GB流量、30元电影票抵扣券2张等（中国移动网龄成长礼）",
-    "conditions": "中国移动网龄成长礼：属地特色「人人领流量至高100GB」可立即领取；网龄生日礼30元电影票抵扣券2张、满30.01元可用，每年网龄生日月可领、仅限领取手机号使用；配图另有轻喜到家蒸汽洗140元券等，以活动页规则为准",
     "risk": ""
   }
 ]
